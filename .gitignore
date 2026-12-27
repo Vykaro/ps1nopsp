@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Build / empacotamento
+build/
+dist/
+*.AppDir/
+*.AppImage
+squashfs-root/
+appimagetool
+*.tar.xz
+
+# Dependencia de terceiros (documentada, nao versionada)
+pop-fe/
+bundle/
+
+# Configuracao e dados locais — nunca versionar
+config.json
+*.local
+.env
